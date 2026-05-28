@@ -1,0 +1,102 @@
+<h2 id="pb162-1-vnitrosemestr-ln-zkou-ka">PB162: 1. vnitrosemestrální zkouška</h2>
+<h2 id="obecn-pravidla">Obecná pravidla</h2>
+<ul>
+<li>Existující rozhraní ani třídy neměňte (pokud to vyloženě nevyžaduje zadání)!</li>
+<li>Kód NEMUSÍTE dokumentovat pomocí JavaDoc komentářů.</li>
+<li>Používejte zásadně <strong>privátní atributy</strong>.</li>
+<li>Vyhněte se zbytečným duplicitám v kódu.</li>
+<li>Zbytečné metody budou penalizovány.</li>
+<li>Dodržujte všechna "best practices" týkající se používaní <code>final</code>, <code>static</code> apod. </li>
+<li>Všechny třídy, které mohou být abstraktní, budou abstraktní.</li>
+<li>Všechny třídy, které mohou být neměnné (immutable), budou neměnné.</li>
+<li>Vyvarujte se vlastních konstantních hodnot skrytých uvnitř metod.</li>
+<li><strong>Pokud kód nejde v okamžiku odevzdání přeložit, tak je zkouška automaticky za 0 bodů!</strong> <ul>
+<li>Z důvodu přeložitelnosti je povoleno zakomentovat (nikoliv mazat) dodaný kód, zejména ve třídě Demo.</li>
+<li>Jinak platí, že existující rozhraní ani třídy neměňte, pokud nejsou změny přímo vyžadovány zadáním!</li>
+</ul>
+</li>
+<li><strong>Odevzdání:</strong><ul>
+<li>+05 minut bez penalizace.</li>
+<li>Pak nastupuje penalizace -2 body za každých 5 minut zpoždění.</li>
+<li>Nejzazší termín pro odevzdání je +30 minut.</li>
+</ul>
+</li>
+</ul>
+<p>Nejprve si pročtěte celé zadání. Příklad je o zařízeních, která lze nabíjet a případně na nich pořizovat a 
+procházet fotky.</p>
+<h2 id="zad-n-">Zadání</h2>
+<p>Vytvořte třídy <code>MobilePhone</code> (telefon) a <code>Headphones</code> (sluchátka) podle následujícího popisu. 
+Vyhněte se opakování kódu zavedením vhodné hierarchie tříd. </p>
+<ul>
+<li>Sluchátka jsou nabíjecí (viz rozhraní <code>Chargeable</code>). Výdrž v minutách je zadána při jejich vytvoření. 
+Pokud výdrž zadána není, použije se hodnota 10000 minut.</li>
+<li>Sluchátka se při použití v kontextu textových řetězců převedou na 
+"Headphones has currently MIN minutes of electric power.", kde <code>MIN</code> je aktuální výdrž.</li>
+<li>Mobil je rovněž nabíjecí, výdrž je dána při jeho vytvoření, nebo se použije defaultní kapacita 3000 minut.</li>
+<li>Při převodu na text se u mobilu použije "Mobile Phone has currently MIN minutes of electric power."
+Pro implementaci využijte překrytí (override) tak, aby se v kódu mobilu neopakoval stejný text, jako je u sluchátek.</li>
+</ul>
+<p>Vytvořte fotografii (<code>Photo</code>) odkazovanou z rozhraní <code>PhotoDevice</code>. </p>
+<ul>
+<li>Každá fotografie má název souboru (text, např. "IMG_1.JPG"), šířku a výšku (celá čísla).</li>
+<li>Při převodu na text se u fotky použije "FILE: WIDTHxHEIGHT", 
+kde <code>FILE</code> je název souboru, <code>WIDTH</code> šířka a <code>HEIGHT</code> výška fotky.</li>
+<li>Dvě fotografie jsou stejné, pokud mají stejný název souboru (bez ohledu na rozměry).</li>
+<li>Rozhodněte, jestli se bude jednat o třídu (class), záznam (record) nebo výčtový typ (enum). 
+Upřednostňujeme co nejkompaktnější a tudíž dobře čitelný zápis.</li>
+</ul>
+<p>Mobil umí pořizovat fotografie. </p>
+<ul>
+<li>Fotografie jsou ukládány do pole. Jeho velikost (tj. maximální počet fotek) je dána parametrem konstruktorů.
+Nová fotka se vždy uloží na poslední volné místo pole. Pro jednoduchost fotky nikdy nemažeme.</li>
+<li>Mobil vytváří fotografie s názvem "IMG_N.JPG" o rozlišení <code>1024x768</code>. 
+"IMG_" je prefix, <code>N</code> je pořadové číslo fotografie a <code>.JPG</code> je koncovka formátu. 
+Prefix a koncovka se nikdy nemění. První fotka pořízená daným mobilem má pořadové číslo 1.</li>
+<li>Iterátor fotek implementujte jako vnitřní třídu. Sami rozhodněte, jestli statickou nebo ne.</li>
+</ul>
+<p>Vytvořte utility třídu <code>DeviceTester</code> s následující metodou:</p>
+<ul>
+<li><code>photoTest()</code> vezme jako vstupní argumenty zařízení schopné fotit, vytvoří jednu fotku a poté 
+na standardní výstup vypíše informace o všech fotkách v mobilu - co řádek, to jedna fotka.</li>
+</ul>
+<p>Rozšiřte funkcionality rozhraní <code>Chargeable</code> tak, aby umožňovalo úplné nabití bezparametrickou metodou 
+<code>void charge()</code></p>
+<ul>
+<li>Nová funkcionalita bude do kódu přidána bez zásahu do již existujících tříd implementujících rozhraní <code>Chargeable</code>.</li>
+<li>Využijte přetížení (overloading), kdy jako doba nabíjení se použije desetina z největšího celého čísla 
+(zaokrouhlená nebo oříznutá hodnota).</li>
+</ul>
+<h2 id="kontroln-v-pis">Kontrolní výpis</h2>
+<p>Třída <code>Demo</code> slouží pro vaši kontrolu funkčnosti kódu a obsahuje také logiku volání metod. 
+Správný výstup by měl vypadat následovně:</p>
+<pre><code>Mobile Phone has currently 3000 minutes of electric power.
+Using Mobile Phone for playing Snake for 2000 minutes -&gt; Success.
+Using Mobile Phone for playing Snake for another 2000 minutes without charging -&gt; Discharged.
+Mobile Phone has currently 0 minutes of electric power.
+
+Charging Mobile Phone for 6000 minutes.
+Using Mobile Phone for playing Snake again for 10 minutes -&gt; Success.
+Mobile Phone has currently 2990 minutes of electric power.
+Fully charging the Mobile Phone.
+Mobile Phone has currently 3000 minutes of electric power.
+Charging the Mobile Phone with negative value
+Mobile Phone has currently 3000 minutes of electric power.
+
+<span class="hljs-keyword">Testing </span>headphones
+Headphones has currently 400 minutes of electric power.
+Headphones has currently 0 minutes of electric power.
+
+<span class="hljs-keyword">Testing </span>phone - 1st photo:
+IMG_1.JPG: 1024x768
+<span class="hljs-keyword">Testing </span>phone - 2nd photo:
+IMG_1.JPG: 1024x768
+IMG_2.JPG: 1024x768
+<span class="hljs-keyword">Testing </span>phone - 3rd photo:
+IMG_1.JPG: 1024x768
+IMG_2.JPG: 1024x768
+IMG_3.JPG: 1024x768
+<span class="hljs-keyword">Testing </span>phone - 4th photo:
+IMG_1.JPG: 1024x768
+IMG_2.JPG: 1024x768
+IMG_3.JPG: 1024x768
+</code></pre>

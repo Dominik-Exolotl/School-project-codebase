@@ -1,0 +1,9 @@
+{
+    "files.associations": {
+        "*.rmd": "markdown",
+        "iostream": "cpp",
+        "cmath": "cpp",
+        "cassert": "cpp"
+    },
+    "makefile.configureOnOpen": true
+}

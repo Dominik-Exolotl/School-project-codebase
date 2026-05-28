@@ -1,0 +1,32 @@
+# Životní cyklus hodnot
+
+Ukázky:
+
+ 1. ‹xxx›
+ 2. ‹numbers›  – a list of numbers which remember their type
+ 3. ‹refs›     – overloading with references
+ 4. ‹pool›     – ownership and indirect references
+
+Elementární příklady:
+
+ 1. ‹xxx›      – 
+ 2. ‹circle›   – přetěžování konstruktorů
+ 3. ‹force›    – konstruktory a operátory
+
+Přípravy:
+
+ 1. ‹distance› – vzdálenost v rovině
+ 2. ‹least›    – nejmenší prvek bez kopií
+ 3. ‹loan›     – bankovní půjčka
+ 4. ‹zipper›   – jednoduchá datová struktura
+ 5. ‹rpn›      – postfixová aritmetika s přetěžováním
+ 6. ‹eval›     – infixová aritmetika s vlastnictvím zdrojů
+
+Řešené příklady:
+
+ 1. ‹complex›  – přetěžování konstruktorů
+ 2. ‹xxx›
+ 3. ‹search›   – vyhledávací strom s uzly v poli
+ 4. ‹bitptr›   – odkaz na jednotlivý bit
+ 5. ‹xxx›
+ 6. ‹sort›     – řazení různých typů kontejnerů

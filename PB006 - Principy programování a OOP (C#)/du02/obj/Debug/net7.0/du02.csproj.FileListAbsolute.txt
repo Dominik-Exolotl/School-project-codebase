@@ -1,0 +1,14 @@
+D:\More_programs\PB006\du02\obj\Debug\net7.0\du02.GeneratedMSBuildEditorConfig.editorconfig
+D:\More_programs\PB006\du02\obj\Debug\net7.0\du02.AssemblyInfoInputs.cache
+D:\More_programs\PB006\du02\obj\Debug\net7.0\du02.AssemblyInfo.cs
+D:\More_programs\PB006\du02\obj\Debug\net7.0\du02.csproj.CoreCompileInputs.cache
+D:\More_programs\PB006\du02\bin\Debug\net7.0\du02.exe
+D:\More_programs\PB006\du02\bin\Debug\net7.0\du02.deps.json
+D:\More_programs\PB006\du02\bin\Debug\net7.0\du02.runtimeconfig.json
+D:\More_programs\PB006\du02\bin\Debug\net7.0\du02.dll
+D:\More_programs\PB006\du02\bin\Debug\net7.0\du02.pdb
+D:\More_programs\PB006\du02\obj\Debug\net7.0\du02.dll
+D:\More_programs\PB006\du02\obj\Debug\net7.0\refint\du02.dll
+D:\More_programs\PB006\du02\obj\Debug\net7.0\du02.pdb
+D:\More_programs\PB006\du02\obj\Debug\net7.0\du02.genruntimeconfig.cache
+D:\More_programs\PB006\du02\obj\Debug\net7.0\ref\du02.dll

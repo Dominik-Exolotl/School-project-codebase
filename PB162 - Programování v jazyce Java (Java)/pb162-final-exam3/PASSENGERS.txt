@@ -1,0 +1,5 @@
+business:Karl von Trautenberg
+business:Elon Musk
+economy:Pepik Novak
+economy:Pavel Student
+business:Jeff Bezos
