@@ -1,0 +1,5 @@
+Pro spuštění hry Pirates of the 31st century je třeba prvně nainstalovat Python z odkazu https://www.python.org/downloads/
+
+To by mělo stačit. Pokud by se ale naskytly problémy s moduly, stačí do konzole (Win + r, cmd; Příkazový řádek ve Startu) zadat příkaz ve tvaru:
+pip install *
+kde hvězdička značí problematický modul (pozor, tkinter je třeba do příkazu zadat jako tk).

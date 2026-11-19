@@ -1,0 +1,5 @@
+50199
+3
+1649662771.6229293
+Cruiser,-250.0,-225.0;Cruiser,47.0,-52.0;Fighter ship,130.0,8.0;Fighter ship,-14.0,-244.0;Battleship,-50.0,-104.0;Battleship,127.0,51.0;Cruiser,71.0,219.0;
+Hand of the pirates ;Fighter strength ;Fighter strength ;Fighter strength ;Cruiser strength ;Cruiser strength ;Cruiser strength ;Cruiser strength ;Cruiser strength ;
