@@ -8,4 +8,6 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = du05
-build_property.ProjectDir = D:\More_programs\PB006\du05\
+build_property.ProjectDir = D:\Staré dokumenty do školy\Private-school-project-codebase\Private-school-project-codebase\PB006 - Principy programování a OOP (C#)\du05\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
